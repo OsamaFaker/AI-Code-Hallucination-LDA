@@ -435,3 +435,25 @@ conda env create -f environment.yml
 ## 21. Citation
 
 See `CITATION.cff`.
+
+## 22. 70-study update (minor revision)
+
+The second-rater reconciliation added four primary studies: B022 → S72, B038 → S73,
+B068 → S74 and B157 → S75. Everything in §1–§20 is the frozen 66-study analysis and is
+**unchanged**. The update is kept in `update_70/`:
+
+- **Adopted approach (`update_70/recommended_option3_report/`).** The primary analysis
+  keeps the frozen 66-study models and assigns S72–S75 to them by out-of-sample
+  projection. The sensitivity analysis re-runs the complete protocol (Stages 1–7) on
+  all 70 studies. `REPORT.md` holds the results and suggested manuscript text, and
+  `figures/` holds the figures in the manuscript style.
+- **Alternatives evaluated:** `option1_projection/`, `option2_full_protocol_70/` and
+  `option3_projection_plus_refit/`, compared in `COMPARISON_OF_OPTIONS.md`.
+- **New code:** `src/add_studies_70.py` prepares S72–S75 with the unchanged Stage-0
+  code. `src/project_new_studies.py` runs the projection.
+  `src/stage1_sweep_parallel.py` is a parallel Stage-1 driver; on a 12-cell sample it
+  matched the frozen serial results exactly. `src/make_update70_figures.py` draws the
+  figures.
+
+The full texts and PDFs of the added studies are not redistributed. The same applies to
+the answer keys of the new blinded packets.

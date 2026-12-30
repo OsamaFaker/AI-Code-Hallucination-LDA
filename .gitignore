@@ -9,3 +9,10 @@ __pycache__/
 
 # Saved model artifacts (large, regenerable from the frozen seeds and configuration)
 models/
+
+# Source PDFs of the 4 studies added in the 70-study update (copyrighted; not redistributed)
+new_primary_studies/
+# Local working copies of the full texts inside the 70-study refit workspace (copyrighted)
+update_70/**/extraction/fulltext/
+# Answer keys for the 70-study blinded packets: not published while those packets may still be rated
+update_70/**/ANSWER_KEY_do_not_share_with_raters.md

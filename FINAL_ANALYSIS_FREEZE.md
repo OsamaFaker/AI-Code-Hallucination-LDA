@@ -35,3 +35,11 @@ Any future change to a reported value or label requires a new dated entry
 here and a corresponding checksum update. See `src/verify_frozen_outputs.py`
 for an automated check of internal consistency between the files above and
 the narrative reports.
+
+## Addendum, 2026-12-30: 70-study update
+
+The second-rater reconciliation added four primary studies (S72–S75). The frozen
+66-study values, labels and checksums above are **unchanged**. The update is kept
+separately in `update_70/`. In the adopted approach, the four studies are projected onto
+the frozen models, and a full-protocol re-run on 70 studies serves as a sensitivity
+analysis (see `README.md` §22).

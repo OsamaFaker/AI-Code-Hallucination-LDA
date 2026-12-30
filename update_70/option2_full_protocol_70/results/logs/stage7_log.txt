@@ -1,0 +1,9 @@
+VERIFIED: reconstructed models exactly match frozen dominant-study counts (deterministic refit from frozen seed/config -- not a new fit).
+VERIFIED document-level ARI=0.0660 NMI=0.1299 (frozen record: ARI=0.2384 NMI=0.2738)
+Permutation test (10000 perms, seed=42): p_ARI=0.00780 p_NMI=0.00810
+meta_vocab=233 ft_vocab=1583 shared=21 (9.01% of meta, 1.33% of ft)
+  meta0 <-> ft1: coverage_meta=0.089 coverage_ft=0.118 JS=0.4433 cos=0.7012 jacc10=0.4286 jacc20=0.9048
+  meta1 <-> ft3: coverage_meta=0.074 coverage_ft=0.028 JS=0.4467 cos=0.5244 jacc10=0.4286 jacc20=0.9048
+  meta2 <-> ft2: coverage_meta=0.047 coverage_ft=0.061 JS=0.653 cos=0.8263 jacc10=0.4286 jacc20=0.9048
+  meta3 <-> ft0: coverage_meta=0.027 coverage_ft=0.026 JS=0.4369 cos=0.5448 jacc10=0.3333 jacc20=0.9048
+Wrote intersection_analysis.csv, permutation_test.csv, contingency_matrix.csv

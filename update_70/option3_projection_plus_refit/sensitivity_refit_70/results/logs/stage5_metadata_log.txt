@@ -1,0 +1,53 @@
+[metadata] Stage 5: k=2 medoid_seed=606
+[metadata] k=2 subsampling 10/100 js=0.845 ari=0.730 nmi=0.695 (0.2s)
+[metadata] k=2 subsampling 20/100 js=0.855 ari=0.610 nmi=0.516 (0.2s)
+[metadata] k=2 subsampling 30/100 js=0.888 ari=0.929 nmi=0.888 (0.2s)
+[metadata] k=2 subsampling 40/100 js=0.876 ari=0.669 nmi=0.568 (0.2s)
+[metadata] k=2 subsampling 50/100 js=0.909 ari=0.860 nmi=0.812 (0.2s)
+[metadata] k=2 subsampling 60/100 js=0.898 ari=0.929 nmi=0.888 (0.2s)
+[metadata] k=2 subsampling 70/100 js=0.916 ari=0.929 nmi=0.888 (0.2s)
+[metadata] k=2 subsampling 80/100 js=0.901 ari=0.929 nmi=0.888 (0.2s)
+[metadata] k=2 subsampling 90/100 js=0.900 ari=0.929 nmi=0.888 (0.2s)
+[metadata] k=2 subsampling 100/100 js=0.898 ari=0.929 nmi=0.888 (0.2s)
+[metadata] k=2 training-effort sensitivity: {'k': 2, 'js_similarity': 0.93791, 'dominant_topic_agreement_ari': 0.94285, 'dominant_topic_agreement_nmi': 0.90609}
+[metadata] k=2 dictionary sensitivity: 2 neighbours checked
+[metadata] Stage 5: k=3 medoid_seed=909
+[metadata] k=3 subsampling 10/100 js=0.851 ari=0.834 nmi=0.826 (0.2s)
+[metadata] k=3 subsampling 20/100 js=0.857 ari=0.951 nmi=0.937 (0.2s)
+[metadata] k=3 subsampling 30/100 js=0.867 ari=0.893 nmi=0.894 (0.2s)
+[metadata] k=3 subsampling 40/100 js=0.856 ari=0.843 nmi=0.830 (0.2s)
+[metadata] k=3 subsampling 50/100 js=0.844 ari=0.794 nmi=0.769 (0.2s)
+[metadata] k=3 subsampling 60/100 js=0.870 ari=0.843 nmi=0.809 (0.2s)
+[metadata] k=3 subsampling 70/100 js=0.861 ari=0.741 nmi=0.734 (0.2s)
+[metadata] k=3 subsampling 80/100 js=0.841 ari=0.832 nmi=0.827 (0.2s)
+[metadata] k=3 subsampling 90/100 js=0.846 ari=0.742 nmi=0.727 (0.2s)
+[metadata] k=3 subsampling 100/100 js=0.857 ari=0.689 nmi=0.691 (0.2s)
+[metadata] k=3 training-effort sensitivity: {'k': 3, 'js_similarity': 0.87735, 'dominant_topic_agreement_ari': 0.83102, 'dominant_topic_agreement_nmi': 0.80237}
+[metadata] k=3 dictionary sensitivity: 2 neighbours checked
+[metadata] Stage 5: k=4 medoid_seed=1818
+[metadata] k=4 subsampling 10/100 js=0.797 ari=0.577 nmi=0.645 (0.2s)
+[metadata] k=4 subsampling 20/100 js=0.761 ari=0.565 nmi=0.552 (0.2s)
+[metadata] k=4 subsampling 30/100 js=0.775 ari=0.529 nmi=0.600 (0.2s)
+[metadata] k=4 subsampling 40/100 js=0.746 ari=0.508 nmi=0.560 (0.2s)
+[metadata] k=4 subsampling 50/100 js=0.770 ari=0.496 nmi=0.595 (0.2s)
+[metadata] k=4 subsampling 60/100 js=0.775 ari=0.761 nmi=0.755 (0.2s)
+[metadata] k=4 subsampling 70/100 js=0.766 ari=0.418 nmi=0.480 (0.2s)
+[metadata] k=4 subsampling 80/100 js=0.763 ari=0.589 nmi=0.584 (0.2s)
+[metadata] k=4 subsampling 90/100 js=0.764 ari=0.626 nmi=0.657 (0.2s)
+[metadata] k=4 subsampling 100/100 js=0.811 ari=0.548 nmi=0.627 (0.2s)
+[metadata] k=4 training-effort sensitivity: {'k': 4, 'js_similarity': 0.84026, 'dominant_topic_agreement_ari': 0.81024, 'dominant_topic_agreement_nmi': 0.78969}
+[metadata] k=4 dictionary sensitivity: 2 neighbours checked
+[metadata] Stage 5: k=5 medoid_seed=1818
+[metadata] k=5 subsampling 10/100 js=0.793 ari=0.697 nmi=0.766 (0.2s)
+[metadata] k=5 subsampling 20/100 js=0.761 ari=0.584 nmi=0.635 (0.2s)
+[metadata] k=5 subsampling 30/100 js=0.757 ari=0.523 nmi=0.627 (0.2s)
+[metadata] k=5 subsampling 40/100 js=0.695 ari=0.409 nmi=0.548 (0.3s)
+[metadata] k=5 subsampling 50/100 js=0.784 ari=0.568 nmi=0.685 (0.2s)
+[metadata] k=5 subsampling 60/100 js=0.802 ari=0.715 nmi=0.754 (0.2s)
+[metadata] k=5 subsampling 70/100 js=0.764 ari=0.392 nmi=0.523 (0.2s)
+[metadata] k=5 subsampling 80/100 js=0.736 ari=0.446 nmi=0.562 (0.2s)
+[metadata] k=5 subsampling 90/100 js=0.816 ari=0.738 nmi=0.789 (0.2s)
+[metadata] k=5 subsampling 100/100 js=0.804 ari=0.744 nmi=0.789 (0.2s)
+[metadata] k=5 training-effort sensitivity: {'k': 5, 'js_similarity': 0.82144, 'dominant_topic_agreement_ari': 0.62002, 'dominant_topic_agreement_nmi': 0.66222}
+[metadata] k=5 dictionary sensitivity: 2 neighbours checked
+[metadata] STAGE 5 (subsampling + training-effort + dictionary sensitivity) DONE

@@ -1,0 +1,109 @@
+# Internal Interpretation Packet -- fulltext, k=5 (medoid seed=1313)
+
+Analyst-facing only -- NOT shown to raters (contains prevalence/quantitative info).
+
+## Topic 0
+
+- Probability-based prevalence: 0.2321
+- Top-20 probability terms: participant, course, trust, education, assignment, attack, instructor, interview, activity, mode, survey, online, idea, creative, dialogue, maintenance, chatbot, artifact, secure, expert
+- Top-20 FREX terms: teacher, lecture, exam, learner, instructor, lab, trust, dialogue, teach, material, college, artifact, chatbot, insecure, interview, reflection, flawed, personal, perception, book
+
+### Top-10 highest-loading studies
+
+| Study_ID | probability | title |
+|---|---|---|
+| S42 | 0.9999 | From Ban It Till We Understand It to Resistance is Futile: How University Programming Instructors Plan to Adapt as More Students Use AI Code Generation and Explanation Tools such as ChatGPT and GitHub Copilot |
+| S52 | 0.9999 | Poisoned ChatGPT Finds Work for Idle Hands: Exploring Developers’ Coding Practices with Insecure Suggestions from Poisoned AI Models |
+| S14 | 0.9999 | Beyond Code Generation: An Observational Study of ChatGPT Usage in Software Engineering Practice |
+| S61 | 0.9998 | Cracking the Code: Co-coding with AI in Creative Programming Education |
+| S01 | 0.9995 | A Pilot Study on Secure Code Generation with ChatGPT for Web Applications |
+| S29 | 0.9835 | Does ChatGPT Help With Introductory Programming? An Experiment of Students Using ChatGPT in CS1 |
+| S60 | 0.9451 | Would ChatGPT-facilitated programming mode impact college students’ programming behaviors, performances, and perceptions? An empirical study |
+| S16 | 0.9267 | Bridging the Theory-Practice Gap in a Maintenance Programming Course: An Experience Report |
+| S62 | 0.9185 | “It would work for me too”: How Online Communities Shape Software Developers’ Trust in AI-Powered Code Generation Tools |
+| S54 | 0.8145 | The Future of Grading Programming Assignments in Education: The Role of ChatGPT in Automating the Assessment and Feedback Process |
+
+## Topic 1
+
+- Probability-based prevalence: 0.1303
+- Top-20 probability terms: participant, conflict, taxonomy, survey, technical, buggy, mode, exploration, intent, codegen, workflow, codereval, wrong, usability, frequency, say, def, industry, practitioner, stack
+- Top-20 FREX terms: taxonomy, conflict, codereval, corner, intent, docstring, conflicting, technical, switch, industry, repetition, exploration, factual, missing, surface, p4, usability, practitioner, oracle, spend
+
+### Top-10 highest-loading studies
+
+| Study_ID | probability | title |
+|---|---|---|
+| S17 | 0.9999 | Bugs in Large Language Models Generated Code: An Empirical Study |
+| S48 | 0.9859 | LLM-Based Test-Driven Interactive Code Generation User Study and Empirical Evaluation |
+| S19 | 0.9652 | Case study: using AI-assisted code generation in mobile teams |
+| S45 | 0.8852 | Grounded Copilot: How Programmers Interact with Code-Generating Models |
+| S47 | 0.8589 | LLM Hallucinations in Practical Code Generation: Phenomena, Mechanism, and Mitigation |
+| S36 | 0.7443 | Beyond Functional Correctness: Exploring Hallucinations in LLM-Generated Code |
+| S33 | 0.7243 | Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models |
+| S57 | 0.6576 | User Centric Evaluation of Code Generation Tools |
+| S39 | 0.4468 | Exploring Early Adopters’ Perceptions of ChatGPT as a Code Generation Tool |
+| S08 | 0.3241 | An Empirical Study of the Code Generation of Safety-Critical Software Using LLMs |
+
+## Topic 2
+
+- Probability-based prevalence: 0.1289
+- Top-20 probability terms: exercise, conversation, buggy, repair, predict, vulnerable, verification, direct, coverage, leetcode, sentiment, wrong, array, humaneval, gpt-3, chat, baseline, resolve, bard, successful
+- Top-20 FREX terms: exercise, sentiment, bard, direct, satisfaction, conversation, commit, refactoring, predict, repair, coverage, verification, merge, refactor, acceptance, proficiency, buggy, refactore, extraction, gpt-3
+
+### Top-10 highest-loading studies
+
+| Study_ID | probability | title |
+|---|---|---|
+| S43 | 0.9998 | Fight Fire with Fire: How Much Can We Trust ChatGPT on Source Code-Related Tasks? |
+| S56 | 0.9997 | Unmasking the giant: A comprehensive evaluation of ChatGPT's proficiency in coding algorithms and data structures |
+| S12 | 0.9996 | Automated Programming Exercise Generation in the Era of Large Language Models |
+| S18 | 0.9993 | Can ChatGPT Support Developers? An Empirical Evaluation of Large Language Models for Code Generation |
+| S59 | 0.8905 | Why Do Developers Engage with ChatGPT in Issue-Tracker? Investigating Usage and Reliance on ChatGPT-Generated Code |
+| S28 | 0.6011 | Digital Rubber Duck: Leveraging Large Language Models for Extreme Programming |
+| S41 | 0.5841 | Extending the Frontier of ChatGPT: Code Generation and Debugging |
+| S38 | 0.4839 | Exploring the Verifiability of Code Generated by GitHub Copilot |
+| S07 | 0.4805 | AI-assisted coding: Experiments with GPT-4 |
+| S64 | 0.4227 | Pair programming with ChatGPT for sampling and estimation of copulas |
+
+## Topic 3
+
+- Probability-based prevalence: 0.1762
+- Top-20 probability terms: package, javascript, round, assignment, multi, runtime, leetcode, frequency, fixing, submission, grade, cyclomatic, a., memory, inefficient, precision, c++, valid, hallucinate, temperature
+- Top-20 FREX terms: package, inefficient, runtime, cyclomatic, precision, fixing, rubric, submission, trial, javascript, round, malicious, invocation, gemini, moderate, mark, pseudo, c++, maintainability, tutor
+
+### Top-10 highest-loading studies
+
+| Study_ID | probability | title |
+|---|---|---|
+| S50 | 0.9999 | No Need to Lift a Finger Anymore? Assessing the Quality of Code Generation by ChatGPT |
+| S58 | 0.9999 | We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs |
+| S51 | 0.9997 | On Mitigating Code LLM Hallucinations with API Documentation |
+| S72 | 0.9997 | Program Code Generation with Generative AIs |
+| S66 | 0.9997 | Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities |
+| S10 | 0.9503 | Applying Large Language Models to Enhance the Assessment of Parallel Functional Programming Assignments |
+| S74 | 0.7686 | Large Language Models can Help with Biostatistics and Coding Needed in Radiology Research |
+| S46 | 0.7408 | Hallucinating AI Hijacking Attack: Large Language Models and Malicious Code Recommenders |
+| S15 | 0.7314 | Beyond Functional Correctness: An Exploratory Study on the Time Efficiency of Programming Assignments |
+| S30 | 0.6864 | Enhancing Computer Programming Education with LLMs: A Study on Effective Prompt Engineering for Python Code Generation |
+
+## Topic 4
+
+- Probability-based prevalence: 0.3326
+- Top-20 probability terms: similarity, humaneval, dependency, determinism, iteration, bridge, refinement, truth, candidate, consistency, ground, property, module, modular, baseline, mbpp, app, prediction, codegen, predict
+- Top-20 FREX terms: similarity, bridge, modular, cot, determinism, module, structural, v2, refinement, prediction, bleu, concise, property, skeleton, mapping, truth, syntactic, app, edge, agent
+
+### Top-10 highest-loading studies
+
+| Study_ID | probability | title |
+|---|---|---|
+| S09 | 0.9999 | An Empirical Study of the Non-determinism of ChatGPT in Code Generation |
+| S20 | 0.9999 | Chain-of-Programming (CoP): Empowering Large Language Models for Geospatial Code Generation |
+| S26 | 0.9998 | De-Hallucinator: Iterative Grounding for LLM-Based Code Completion |
+| S75 | 0.9998 | AI-Assisted Programming with Test-Based Refinement |
+| S70 | 0.9998 | Towards Mitigating API Hallucination in Code Generated by LLMs with Hierarchical Dependency Aware |
+| S73 | 0.9998 | Guiding ChatGPT for Better Code Generation: An Empirical Study |
+| S25 | 0.9997 | COLLU-BENCH: A BENCHMARK FOR PREDICTING LANGUAGE MODEL HALLUCINATIONS IN CODE |
+| S34 | 0.9648 | Experiences and Challenges in AI-Driven Modular Software Development Using Large Language Models for Code Generation |
+| S32 | 0.9473 | Evaluating Large Language Models in Class-Level Code Generation |
+| S65 | 0.9465 | HAVEN: Hallucination-Mitigated LLM for Verilog Code Generation Aligned with HDL Engineers |
+

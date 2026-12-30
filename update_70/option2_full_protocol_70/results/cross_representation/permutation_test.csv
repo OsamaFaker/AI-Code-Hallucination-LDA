@@ -1,0 +1,2 @@
+observed_ari,observed_nmi,perm_ari_mean,perm_ari_sd,perm_nmi_mean,perm_nmi_sd,p_ari,p_nmi,seed,n_permutations
+0.066,0.1299,0.0005,0.0205,0.0543,0.0249,0.007799220077992201,0.008099190080991902,42,10000

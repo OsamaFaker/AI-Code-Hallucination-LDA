@@ -1,0 +1,16 @@
+[metadata] FROZEN CONFIG: {'hf': 'A', 'bigrams': False, 'no_below': 6, 'no_above': 0.4, 'alpha': 1.0, 'eta': 'auto', 'passes': 20, 'iterations': 200} vocab=233
+[metadata] k=7 DONE mean_cv=0.36081 mean_stability=0.48623 zero_dom=0 thin<5=0 entropy=0.95238 (16s)
+[metadata] k=8 DONE mean_cv=0.35525 mean_stability=0.46182 zero_dom=0 thin<5=1 entropy=0.93728 (15s)
+[metadata] k=9 DONE mean_cv=0.3647 mean_stability=0.45777 zero_dom=1 thin<5=2 entropy=0.91675 (17s)
+[metadata] k=10 DONE mean_cv=0.36106 mean_stability=0.44303 zero_dom=1 thin<5=2 entropy=0.91446 (18s)
+[metadata] k=11 DONE mean_cv=0.36629 mean_stability=0.44065 zero_dom=1 thin<5=4 entropy=0.86551 (18s)
+[metadata] k=12 DONE mean_cv=0.37098 mean_stability=0.43676 zero_dom=1 thin<5=5 entropy=0.91082 (18s)
+[metadata] k=13 DONE mean_cv=0.36727 mean_stability=0.43963 zero_dom=1 thin<5=7 entropy=0.90491 (18s)
+[metadata] k=14 DONE mean_cv=0.3678 mean_stability=0.45085 zero_dom=4 thin<5=5 entropy=0.83883 (20s)
+[metadata] k=15 DONE mean_cv=0.37229 mean_stability=0.45074 zero_dom=5 thin<5=6 entropy=0.81746 (21s)
+[metadata] k=16 DONE mean_cv=0.37409 mean_stability=0.44818 zero_dom=5 thin<5=9 entropy=0.82972 (22s)
+[metadata] k=17 DONE mean_cv=0.3696 mean_stability=0.45357 zero_dom=5 thin<5=9 entropy=0.84842 (23s)
+[metadata] k=18 DONE mean_cv=0.36891 mean_stability=0.45268 zero_dom=5 thin<5=9 entropy=0.84367 (25s)
+[metadata] k=19 DONE mean_cv=0.3645 mean_stability=0.45089 zero_dom=5 thin<5=10 entropy=0.85941 (45s)
+[metadata] k=20 DONE mean_cv=0.36551 mean_stability=0.45102 zero_dom=6 thin<5=13 entropy=0.79753 (85s)
+[metadata] STAGE 3 DONE in 6.1 min

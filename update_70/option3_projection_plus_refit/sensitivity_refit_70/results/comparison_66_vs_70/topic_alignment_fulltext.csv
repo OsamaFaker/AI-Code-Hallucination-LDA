@@ -1,0 +1,5 @@
+topic_70,topic_66,js_similarity,top10_jaccard,label_66,dominant_70,prevalence_70
+2,0,0.6627,0.4286,"FT0 Programming Education: Instruction, Grading, and Trust",24,0.3424
+3,1,0.5642,0.4286,"FT1 Code Repair, Verification, and Determinism Benchmarking",17,0.2654
+1,2,0.5719,0.25,FT2 Practitioner Perspectives on Package Hallucination and Security Risk,13,0.1626
+0,3,0.5573,0.1765,FT3 Iterative and Retrieval-Based Hallucination Mitigation,16,0.2296

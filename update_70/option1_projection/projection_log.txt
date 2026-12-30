@@ -1,0 +1,12 @@
+[metadata] frozen 66 model verified; counts 66 [22, 16, 15, 13] -> 70 [22, 19, 15, 14]
+   S72: [0.019, 0.405, 0.18, 0.396] (sd max 0.000; in-vocab tokens 71/148)
+   S73: [0.191, 0.364, 0.197, 0.248] (sd max 0.000; in-vocab tokens 40/99)
+   S74: [0.11, 0.559, 0.034, 0.296] (sd max 0.000; in-vocab tokens 68/236)
+   S75: [0.079, 0.117, 0.241, 0.563] (sd max 0.000; in-vocab tokens 19/61)
+[fulltext] frozen 66 model verified; counts 66 [17, 8, 16, 25] -> 70 [17, 9, 17, 27]
+   S72: [0.132, 0.409, 0.094, 0.366] (sd max 0.000; in-vocab tokens 660/3821)
+   S73: [0.107, 0.339, 0.135, 0.419] (sd max 0.000; in-vocab tokens 784/4298)
+   S74: [0.078, 0.096, 0.493, 0.333] (sd max 0.000; in-vocab tokens 354/1590)
+   S75: [0.139, 0.0, 0.258, 0.603] (sd max 0.000; in-vocab tokens 988/4121)
+cross-representation (70, projected): ARI=0.1995 NMI=0.2470 p_ARI=0.00010 p_NMI=0.00010
+Wrote C:\Users\osama\Desktop\AI-Code-Hallucination-LDA-repo\update_70\option1_projection\PROJECTION_REPORT.md

@@ -1,0 +1,5 @@
+study_id,study_category,title,year,doi,included_in_lda
+S72,Primary,Program Code Generation with Generative AIs,2024,10.3390/a17020062,Yes
+S73,Primary,Guiding ChatGPT for Better Code Generation: An Empirical Study,2024,10.1109/SANER60148.2024.00018,Yes
+S74,Primary,Large Language Models can Help with Biostatistics and Coding Needed in Radiology Research,2025,10.1016/j.acra.2024.09.042,Yes
+S75,Primary,AI-Assisted Programming with Test-Based Refinement,2025,10.1007/978-3-031-73741-1_24,Yes

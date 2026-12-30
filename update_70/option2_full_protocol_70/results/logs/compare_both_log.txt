@@ -1,0 +1,4 @@
+[metadata] 66 refit OK [22, 16, 15, 13]; 70 seed=909 counts=[20, 7, 20, 23]; ARI=0.5457 NMI=0.5597 same=50/66; reseed-ARI median=0.2935 range=0.0343-0.5657; ARI(70, seed 1212)=0.2998
+Wrote C:\Users\osama\Desktop\AI-Code-Hallucination-LDA-repo\update_70\option2_full_protocol_70\results\comparison_66_vs_70\comparison_metadata.md
+[fulltext] 66 refit OK [17, 8, 16, 25]; 70 seed=1717 counts=[16, 13, 24, 17]; ARI=0.1503 NMI=0.2487 same=33/66; reseed-ARI median=0.2069 range=0.1046-0.3138; ARI(70, seed 505)=0.0852
+Wrote C:\Users\osama\Desktop\AI-Code-Hallucination-LDA-repo\update_70\option2_full_protocol_70\results\comparison_66_vs_70\comparison_fulltext.md
