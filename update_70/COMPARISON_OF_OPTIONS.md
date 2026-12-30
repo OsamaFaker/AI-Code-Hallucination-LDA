@@ -25,7 +25,7 @@
 | Full-text topic similarity to manuscript (JS) | — | 1.00 | 0.56–0.66 | 0.56–0.66 |
 | Metadata subsampling ARI | 0.806 | (unchanged) | 0.668 | 0.551 |
 | Full-text subsampling ARI | 0.799 | (unchanged) | 0.738 | 0.738 |
-| Cross-representation ARI / NMI | 0.238 / 0.274 | 0.200 / 0.247 | 0.066 / 0.130 | 0.079 / 0.163 |
+| Cross-representation ARI / NMI | 0.238 / 0.274 | 0.199 / 0.247 | 0.066 / 0.130 | 0.079 / 0.163 |
 | Cross-representation permutation p | ≈ 0.0001 | 0.0001 | 0.008 | 0.003 |
 | Confidence of S72–S75 assignment | — | low (0.36–0.60) | mixed (0.41–0.94) | high in full text (0.60–1.00) |
 

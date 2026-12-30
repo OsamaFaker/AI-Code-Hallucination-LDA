@@ -1,7 +1,7 @@
 # 70-study update (four studies added after the second-rater reconciliation)
 
 The four added primary studies are B022 → S72, B038 → S73, B068 → S74 and B157 → S75
-(see `SMR_516_226_70_Reconciliation.xlsx`). The frozen 66-study analysis in the rest of this
+(documented in Supplementary Material S2 of the manuscript). The frozen 66-study analysis in the rest of this
 repository is **unchanged**. This folder holds the three options evaluated for adding the four
 studies.
 

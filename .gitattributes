@@ -1,0 +1,5 @@
+# Keep LF line endings on every system, so that FREEZE_SHA256.txt can be verified
+*.csv text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
+*.py  text eol=lf

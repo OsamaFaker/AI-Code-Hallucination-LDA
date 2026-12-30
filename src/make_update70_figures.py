@@ -82,9 +82,16 @@ def contingency_70():
 
 def fig_contingency_70() -> None:
     mat, perm = contingency_70()
+    # ARI/NMI from the per-study assignments at full precision: the permutation CSV stores them
+    # rounded to 4 decimals (0.1995), and rounding that again to 3 would wrongly give 0.200.
+    from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score
+    m, f = doc_topics("metadata"), doc_topics("fulltext")
+    ari = adjusted_rand_score(m["dominant_topic"], f["dominant_topic"])
+    nmi = normalized_mutual_info_score(m["dominant_topic"], f["dominant_topic"])
+    assert abs(ari - perm["observed_ari"]) < 5e-5 and abs(nmi - perm["observed_nmi"]) < 5e-5
     mmf._heatmap(
         mat, ROW_LABELS, COL_LABELS,
-        annotation=(f"ARI = {perm['observed_ari']:.3f}     NMI = {perm['observed_nmi']:.3f}     "
+        annotation=(f"ARI = {ari:.3f}     NMI = {nmi:.3f}     "
                     f"Permutation test (10,000 reps): empirical p ≈ {perm['p_ari']:.4f}"),
         out_stub=MAIN / "topic_contingency_70", cell_fmt=lambda v: f"{v:d}", cbar_label="No. of studies",
     )

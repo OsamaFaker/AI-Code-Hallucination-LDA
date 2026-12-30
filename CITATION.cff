@@ -1,15 +1,37 @@
 cff-version: 1.2.0
-message: "If you use this reproducibility package, please cite the associated manuscript."
-title: "Dual-Representation LDA Analysis Supporting: The Anatomy of a Phantom - A Socio-Technical Synthesis of AI Code Hallucinations"
+message: "If you use this reproducibility package, please cite it and the associated manuscript."
+title: 'Dual-Representation LDA Analysis Supporting "The Anatomy of a Phantom: A Socio-Technical Synthesis of AI Code Hallucinations"'
 type: software
-date-released: 2026-09-16
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/OsamaFaker/AI-Code-Hallucination-LDA"
+authors:
+  - family-names: Faker
+    given-names: Osama
+    affiliation: "Atılım University, Ankara, Türkiye"
+    orcid: "https://orcid.org/0000-0002-9281-7944"
+  - family-names: Toker
+    given-names: Sacip
+    affiliation: "Atılım University, Ankara, Türkiye"
+    orcid: "https://orcid.org/0000-0003-1437-6642"
 keywords:
-  - latent dirichlet allocation
+  - latent Dirichlet allocation
   - topic modeling
   - systematic mapping review
   - code hallucination
   - large language models
+  - AI code generation
 preferred-citation:
   type: article
   title: "The Anatomy of a Phantom: A Socio-Technical Synthesis of AI Code Hallucinations"
-  status: in-preparation
+  journal: "Empirical Software Engineering"
+  status: submitted
+  authors:
+    - family-names: Faker
+      given-names: Osama
+      affiliation: "Atılım University, Ankara, Türkiye"
+      orcid: "https://orcid.org/0000-0002-9281-7944"
+    - family-names: Toker
+      given-names: Sacip
+      affiliation: "Atılım University, Ankara, Türkiye"
+      orcid: "https://orcid.org/0000-0003-1437-6642"

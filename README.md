@@ -21,12 +21,16 @@ traceability but not used as a source for any value in this README.
 
 ## 2. Study corpus
 
-The systematic mapping review includes **71 studies**: **66 primary** and
-**5 secondary**. The LDA analysis uses the **66 primary studies only** — the
-5 secondary studies are documented but excluded, because they synthesize
-evidence from primary research and are not independent analytical units.
+The systematic mapping review covers **70 primary studies**. The LDA models
+documented in §3–§20 were fitted to **66** of them. The other four (S72–S75)
+were added during the revision of the manuscript and are handled in
+`update_70/` (§22).
 
-- `corpus/corpus_manifest.csv` — all 71 included studies (study_id,
+The corpus files below were frozen before the revision. At that time the
+review also listed 5 secondary studies (71 in total), which were never part
+of the LDA analysis and are no longer part of the review.
+
+- `corpus/corpus_manifest.csv` — the 71 studies listed at the time of the freeze (study_id,
   study_category, title, year, doi, included_in_lda).
 - `corpus/primary_studies_manifest.csv` — the 66-study LDA analytical
   corpus, with PDF checksums and extraction status.
@@ -297,7 +301,7 @@ treated as uniquely revealing the true topic structure.
 ## 16. Repository structure
 
 ```
-corpus/              71-study manifest, 66-study LDA corpus, extraction reports
+corpus/              frozen study manifests, 66-study LDA corpus, extraction reports
 extraction/           full-text extraction diagnostics (raw text is not redistributed)
 preprocessing/        lemmatization audit reports
 src/                  all analysis code (see §17-18 for execution order)
@@ -434,7 +438,8 @@ conda env create -f environment.yml
 
 ## 21. Citation
 
-See `CITATION.cff`.
+See `CITATION.cff`. The code and results are released under the MIT License; `LICENSE`
+lists the third-party material that it does not cover.
 
 ## 22. 70-study update (minor revision)
 
