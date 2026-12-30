@@ -1,0 +1,5 @@
+k,js_similarity,dominant_topic_agreement_ari,dominant_topic_agreement_nmi,mean_abs_prevalence_change
+2,0.96674,0.88722,0.83556,0.00947
+3,0.94824,0.91335,0.90915,0.0132
+4,0.93299,0.84882,0.85171,0.01111
+5,0.94139,0.91604,0.91592,0.00959

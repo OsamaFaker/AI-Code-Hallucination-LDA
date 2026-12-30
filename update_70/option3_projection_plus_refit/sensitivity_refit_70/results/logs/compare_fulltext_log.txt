@@ -1,0 +1,2 @@
+[fulltext] 66 refit OK [17, 8, 16, 25]; 70 seed=1717 counts=[16, 13, 24, 17]; ARI=0.1503 NMI=0.2487 same=33/66; reseed-ARI median=0.2069 range=0.1046-0.3138; ARI(70, seed 505)=0.0852
+Wrote C:\Users\osama\Desktop\AI-Code-Hallucination-LDA-repo\results\update_70\comparison_fulltext.md

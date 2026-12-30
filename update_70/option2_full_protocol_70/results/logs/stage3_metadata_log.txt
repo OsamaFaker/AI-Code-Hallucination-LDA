@@ -1,0 +1,6 @@
+[metadata] FROZEN CONFIG: {'hf': 'A', 'bigrams': False, 'no_below': 6, 'no_above': 0.4, 'alpha': 1.0, 'eta': 'auto', 'passes': 20, 'iterations': 200} vocab=233
+[metadata] k=2 DONE mean_cv=0.2863 mean_stability=0.70812 zero_dom=0 thin<5=0 entropy=0.98523 (31s)
+[metadata] k=3 DONE mean_cv=0.33333 mean_stability=0.63097 zero_dom=0 thin<5=0 entropy=0.99755 (35s)
+[metadata] k=4 DONE mean_cv=0.35806 mean_stability=0.58167 zero_dom=0 thin<5=0 entropy=0.94628 (36s)
+[metadata] k=5 DONE mean_cv=0.36321 mean_stability=0.54529 zero_dom=0 thin<5=0 entropy=0.97255 (36s)
+[metadata] k=6 DONE mean_cv=0.35759 mean_stability=0.50905 zero_dom=0 thin<5=0 entropy=0.97974 (53s)

@@ -1,0 +1,5 @@
+Study_ID,pdf_filename,n_pages,raw_chars,raw_tokens,chars_per_page,alpha_ratio,bad_char_ratio,ocr_triggers,needs_ocr_or_manual_inspection,repeated_header_footer_lines_removed,section_start_heading,section_end_heading,section_detection,substantive_char_count,substantive_token_count
+S72,Program Code Generation with Generative AIs.pdf,19,67353,10749,3544.9,0.8391,0.0,,False,19,introduction,references,high,48735,8152
+S73,Guiding_ChatGPT_for_Better_Code_Generation_An_Empirical_Study-2.pdf,12,68054,10294,5671.2,0.8809,0.0,,False,6,introduction,acknowledg,high,51327,7798
+S74,Large language model.pdf,8,25742,3730,3217.8,0.9312,0.0,,False,6,introduction,acknowledg,high,18789,2788
+S75,AI-Assisted Programming with Test-based Refinement.pdf,25,61394,10472,2455.8,0.9128,0.0,,False,28,introduction,references,high,55389,9304

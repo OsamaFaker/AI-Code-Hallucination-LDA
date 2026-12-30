@@ -1,0 +1,10 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Frozen length cap: 15500 tokens
+2/70 documents exceeded the cap and were length-balanced
+k=2: length-confidence pearson_r=0.203 (p=0.0918), balanced-vs-original JS=0.967 ARI=0.887 NMI=0.836
+k=3: length-confidence pearson_r=0.222 (p=0.0642), balanced-vs-original JS=0.948 ARI=0.913 NMI=0.909
+k=4: length-confidence pearson_r=0.280 (p=0.0188), balanced-vs-original JS=0.933 ARI=0.849 NMI=0.852
+k=5: length-confidence pearson_r=0.449 (p=0.0001), balanced-vs-original JS=0.941 ARI=0.916 NMI=0.916
+Wrote C:\Users\osama\Desktop\AI-Code-Hallucination-LDA-repo\update_70\option2_full_protocol_70\results\fulltext\length_sensitivity_correlation.csv
+Wrote C:\Users\osama\Desktop\AI-Code-Hallucination-LDA-repo\update_70\option2_full_protocol_70\results\fulltext\length_sensitivity_comparison.csv
+2/70 documents length-balanced at cap=15500

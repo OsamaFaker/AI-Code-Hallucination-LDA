@@ -1,0 +1,5 @@
+Study_ID,n_tokens,n_tokens_in_frozen_vocab,dominant_topic,dominant_label,dominant_stable_across_draws,p_topic0,p_topic1,p_topic2,p_topic3,sd_topic0,sd_topic1,sd_topic2,sd_topic3
+S72,148,71,1,T1 AI-Generated Feedback in Programming Education,True,0.0187,0.4055,0.1802,0.3956,0.0,0.0,0.0,0.0
+S73,99,40,1,T1 AI-Generated Feedback in Programming Education,True,0.1905,0.3645,0.1969,0.2481,0.0,0.0,0.0,0.0
+S74,236,68,1,T1 AI-Generated Feedback in Programming Education,True,0.1102,0.5592,0.0342,0.2964,0.0,0.0,0.0,0.0
+S75,61,19,3,"T3 Empirical Code Correctness, Testing, and Non-Determinism",True,0.0789,0.1168,0.2413,0.5629,0.0,0.0,0.0,0.0

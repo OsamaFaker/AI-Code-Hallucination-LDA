@@ -1,0 +1,2 @@
+C:\Users\osama\Desktop\SMR_Major Revision\Major_Revision\Final Copy\LDA\.venv\Lib\site-packages\scipy\spatial\distance.py:1290: RuntimeWarning: invalid value encountered in sqrt
+  return np.sqrt(js / 2.0)

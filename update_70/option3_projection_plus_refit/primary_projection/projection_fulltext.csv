@@ -1,0 +1,5 @@
+Study_ID,n_tokens,n_tokens_in_frozen_vocab,dominant_topic,dominant_label,dominant_stable_across_draws,p_topic0,p_topic1,p_topic2,p_topic3,sd_topic0,sd_topic1,sd_topic2,sd_topic3
+S72,3821,660,1,"FT1 Code Repair, Verification, and Determinism Benchmarking",True,0.1316,0.4091,0.0935,0.3658,0.0,0.0,0.0,0.0
+S73,4298,784,3,FT3 Iterative and Retrieval-Based Hallucination Mitigation,True,0.1066,0.3393,0.1354,0.4187,0.0,0.0,0.0,0.0
+S74,1590,354,2,FT2 Practitioner Perspectives on Package Hallucination and Security Risk,True,0.078,0.0962,0.4933,0.3326,0.0,0.0,0.0,0.0
+S75,4121,988,3,FT3 Iterative and Retrieval-Based Hallucination Mitigation,True,0.1394,0.0,0.2578,0.6028,0.0,0.0,0.0,0.0
